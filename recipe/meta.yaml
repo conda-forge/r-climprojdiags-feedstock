@@ -3,7 +3,7 @@
 
 package:
   name: r-climprojdiags
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: cfd5e6a8ef345f7949126242a60523345a02b3e83f9d3cb6365e26583c75f91e
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
